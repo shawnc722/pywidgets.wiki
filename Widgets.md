@@ -1,3 +1,4 @@
+This page is intended to be a visual library of available widgets to make choosing one to match a given data source easier.
 (currently incomplete)
 
 # ArcsWidget
@@ -16,7 +17,7 @@ One or more arcs that function as curved progress bars, showing numerical data i
 `arcspan`: the angle in degrees the arc should span in total; positive moves counter-clockwise.  
 `arcspace`: the spacing between the centers of each arc, in decimal percentage of the space between text lines (1 = 100%).  
 ### See also:  
-[ProgressArcsWidget](), [ProgressBarWidget]()
+[ProgressArcsWidget](https://github.com/shawnc722/pywidgets/wiki/Widgets#progressarcswidget), [ProgressBarWidget](https://github.com/shawnc722/pywidgets/wiki/Widgets#progressbarwidget)  
 
 # ProgressArcsWidget
 ![progressArcs](https://github.com/shawnc722/pywidgets/assets/45184146/10ec04e8-af9c-4773-be6d-7c248758a9da "A ProgressArcsWidget with default arguments except for title")  
@@ -34,5 +35,5 @@ Progress bars in the form of arcs, aligned with a large text box with each bar m
 `title`: an optional title that sits above the text.  
 `arcpos`: where to place the arcs; one of ["top left", "top right", "bottom left", "bottom right"]  
 ### See also:  
-[ArcsWidget](), the `html_table` function from `widgets.py`  
+[ArcsWidget](https://github.com/shawnc722/pywidgets/wiki/Widgets#arcswidget), the `html_table` function from `widgets.py`  
 
